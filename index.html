@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-US">
 <head>
 <title>Exercise 7: Banh Mi, menus, and layout</title>
 <!-- This is embed code for Google fonts, take a look at  https://fonts.google.com/ for more info, you can just pick fonts and get an embed code which you use here. See how I am controlling them from <style> most of the CSS is just pasted in from Google and I have made tweaks to the weights and added other bits. This is what we will learn next week.-->
@@ -15,7 +15,9 @@
   font-style: normal;
   font-variation-settings: "wdth" 100;
   font-size: 16px;
-  width: 960px;
+  width: 900px;
+  text-align: center;
+    margin: auto;
 }
    
   h1 {
@@ -23,29 +25,69 @@
   font-optical-sizing: auto;
   font-weight: 500;
   font-style: normal;
+  text-align: center;
+  font-size: 22px;
+  line-height: 35px;
   }
   
   ul{
     list-style: none;
     margin: 0;
     padding: 0;
+    font-size: 20px;
   }
   
   li{
     display: inline-block;
-    margin-right: 20px;
+    margin-right: 15px;
+    text-align: center;
   }
   
   li a{
     text-decoration: none;
+    color: #C11C84;
   }
   
   li a:hover{
-    color: green;
+    color: pink;
     text-decoration: underline;
+    background-color: gray;
+  }
+  
+  .container{
+    display: grid; 
+    grid-template-columns: 50% 50%;
+    gap: 10px;
+    padding: 20px;
+    background-color: gray;
+  }
+  
+  .container div img{
+    height: 250px;
+    width: 390px;
+  }
+  .container div p{
+    margin: 25px;
+    font-size: 16px;
+  }
+  
+  .container div{
+    width: 390px;
+    text-align: center;
+    background-color: pink; 
+    margin: 0 auto 30px;
   }
   
   #site-title {
+    font-size: 60px;
+    text-align: center;
+    line-height: 80px;
+    background-color: pink;
+  }
+  
+  #site-title:hover{
+    color: pink;
+    background-color: gray;
   }
   
   nav {
@@ -56,6 +98,18 @@
   }
   
   footer {
+    font-size: 25px;
+    margin: 20px;
+    padding: 10px;
+    text-align: center;
+    background-color: gray;
+    color: pink;
+    font-weight: 600;
+  }
+  
+  footer:hover{
+    color: gray;
+    background-color: pink;
   }
   
 </style>
@@ -70,15 +124,36 @@
 </ul>
 </nav>
   
+  
 <h1>At Greg's Banh Mi, we're serving up the perfect marriage of French and Vietnamese culinary traditions—crispy-on-the-outside, pillowy-on-the-inside baguettes loaded with bold, fresh flavorus that'll make your taste buds sing.</h1>
-<h2>Classic Pork Banh Mi</h2>
+  
+  
+<div class="container">
+<div>
+   <img src="https://github.com/KaleyWing/Exercise6/blob/main/banh-mi.jpg?raw=true" alt="Banh mi sandwhich">
+  <h2>Classic Pork Banh Mi</h2>
 <p>Tender marinated pork topped with crisp pickled vegetables, fresh cilantro, and a smear of pâté on a perfectly crusty baguette. A traditional favorite that balances savory, sweet, and tangy flavors in every bite.</p>
-<h2>Lemongrass Chicken Banh Mi</h2>
-<p>Grilled chicken marinated in fragrant lemongrass and garlic, paired with cucumber, jalapeños, and our house mayo. Light yet satisfying, this sandwich brings bright, aromatic flavors that'll transport you straight to Saigon.</p>
-<h2>Tofu Banh Mi</h2>
-<p>Crispy pan-fried tofu glazed in sweet soy sauce, layered with daikon, carrots, and fresh herbs for a vegetarian delight. Proof that plant-based can be just as bold and craveable as any meat-filled sandwich.</p>
+  </div>
+
+  <div>
+    <img src="https://github.com/KaleyWing/Exercise6/blob/main/banh-mi.jpg?raw=true"  alt="Banh mi sandwhich">
+  <h2>Lemongrass Chicken Banh Mi</h2>
+<p>Grilled chicken marinated in fragrant lemongrass and garlic, paired with cucumber, jalapeños, and our house mayo. Light yet satisfying, this sandwich brings bright, aromatic flavors that'll transport you straight to Saigon.</p>  
+  </div>
+
+  <div>
+    <img src="https://github.com/KaleyWing/Exercise6/blob/main/banh-mi.jpg?raw=true"  alt="Banh mi sandwhich">
+  <h2>Tofu Banh Mi</h2>
+<p>Crispy pan-fried tofu glazed in sweet soy sauce, layered with daikon, carrots, and fresh herbs for a vegetarian delight. Proof that plant-based can be just as bold and craveable as any meat-filled sandwich.</p>  
+  </div>
+
+  <div>
+    <img src="https://github.com/KaleyWing/Exercise6/blob/main/banh-mi.jpg?raw=true"  alt="Banh mi sandwhich">
 <h2>Five-Spice Beef Banh Mi</h2>
 <p>Thinly sliced beef seared with aromatic five-spice blend and served with pickled vegetables and spicy Sriracha mayo. Rich, warming spices meet cool, crunchy toppings for an unforgettable flavor experience.</p>
+  </div>
+  </div>
+ 
 <footer>Because life's too short for boring sandwiches. Greg's got you covered—one crispy baguette at a time.</footer>
 </body>
 </html>
